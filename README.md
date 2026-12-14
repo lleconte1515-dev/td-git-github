@@ -1,1 +1,1 @@
-# Club cybersécurité de notre établissement
+# Club cybersécurité de notre établissement, ouvert aux passionnés du numérique
